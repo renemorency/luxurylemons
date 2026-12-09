@@ -8,5 +8,5 @@ window.LL_CONFIG = {
 
   // 2. While true, guessed copy is highlighted with a pink "placeholder" tag.
   //    Set to false before showing the site publicly.
-  showPlaceholders: true
+  showPlaceholders: false
 };
