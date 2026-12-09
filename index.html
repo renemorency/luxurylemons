@@ -13,7 +13,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="config.js"></script>
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </head>
 <body>
 
@@ -157,18 +156,10 @@
       <p class="price-tag"><strong>£5.98</strong> for a pack of 3 lemons</p>
       <p class="sub">Pop your email in and you'll be first in the queue when Luxury Lemons launch in 2030. <span class="ph">No payment now. We'll email you before anything goes on sale.</span></p>
 
-      <form id="preorder-form" novalidate>
-        <label class="sr-only" for="email">Email address</label>
-        <div class="field-row">
-          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
-          <button class="btn btn-pink btn-big" type="submit" id="submit-btn">Count me in</button>
-        </div>
-        <!-- Honeypot: hidden from people, bots fill it in -->
-        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <label class="consent"><input type="checkbox" name="consent" id="consent" required> Yes, email me about my pre-order and the Luxury Lemons launch. I can unsubscribe any time.</label>
-        <div id="turnstile" class="turnstile"></div>
-        <p id="form-msg" class="form-msg" role="status" aria-live="polite"></p>
-      </form>
+      <div class="gform">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd_QRFGS_cQDBe6n8LOpu_vbGC1bI3MPdjd9Gpd-cXnb8iCcg/viewform?embedded=true" title="Luxury Lemons pre-order form" loading="lazy">Loading the pre-order form…</iframe>
+      </div>
+      <p class="tiny">Form not showing? <a href="https://docs.google.com/forms/d/e/1FAIpQLSd_QRFGS_cQDBe6n8LOpu_vbGC1bI3MPdjd9Gpd-cXnb8iCcg/viewform?usp=sf_link" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
       <p class="tiny"><span class="ph">We'll only use your email for Luxury Lemons news. See our privacy note below.</span></p>
     </div>
   </section>
