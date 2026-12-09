@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luxury Lemons | Mayan lemons with sugar inside. Coming 2030.</title>
+  <meta name="description" content="Luxury Lemons: Mayan lemons with sugar inside, handmade in the UK. Launching 2030. Pre-order with your email.">
+  <meta property="og:title" content="Luxury Lemons: sweet inside. Coming 2030.">
+  <meta property="og:description" content="Mayan lemons with sugar inside, handmade in the UK. Pre-order now.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%8B%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</head>
+<body>
+
+<!-- Reusable lemon drawing -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="lemon" viewBox="0 0 200 140">
+    <path d="M20 70 C 20 30, 60 10, 100 10 C 140 10, 180 30, 180 70 C 180 110, 140 130, 100 130 C 60 130, 20 110, 20 70 Z" fill="#FFE600" stroke="#1B1340" stroke-width="7"/>
+    <path d="M14 70 q-10 -4 -10 0 q0 4 10 0" fill="#1B1340"/>
+    <path d="M186 70 q10 -4 10 0 q0 4 -10 0" fill="#1B1340"/>
+    <path d="M60 45 q15 -15 40 -18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+    <path d="M150 20 q20 -20 40 -8 q-15 18 -40 8 Z" fill="#2BD9A0" stroke="#1B1340" stroke-width="5"/>
+  </symbol>
+  <symbol id="lemon-half" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="92" fill="#FFE600" stroke="#1B1340" stroke-width="7"/>
+    <circle cx="100" cy="100" r="72" fill="#FFF6A8" stroke="#1B1340" stroke-width="4"/>
+    <g stroke="#1B1340" stroke-width="4">
+      <line x1="100" y1="28" x2="100" y2="172"/><line x1="28" y1="100" x2="172" y2="100"/>
+      <line x1="49" y1="49" x2="151" y2="151"/><line x1="151" y1="49" x2="49" y2="151"/>
+    </g>
+    <circle cx="100" cy="100" r="30" fill="#FFFFFF" stroke="#1B1340" stroke-width="4"/>
+    <g fill="#FF3EA5"><rect x="88" y="88" width="9" height="9" transform="rotate(20 92 92)"/><rect x="104" y="92" width="9" height="9" transform="rotate(-15 108 96)"/><rect x="94" y="105" width="9" height="9" transform="rotate(40 98 109)"/></g>
+  </symbol>
+</svg>
+
+<header class="nav" id="top">
+  <a class="logo" href="#top" aria-label="Luxury Lemons home">
+    <svg class="logo-mark" aria-hidden="true"><use href="#lemon"/></svg>
+    <span>Luxury<br>Lemons</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#lemons">The lemons</a>
+    <a href="#how">How they're made</a>
+    <a href="#makers">Made at home</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-pink" href="#preorder">Pre-order</a>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="sticker">Landing 2030</p>
+      <h1>Sweet<br>inside.<br><span class="outline">Seriously.</span></h1>
+      <p class="lead">Mayan lemons with real sugar <em>inside</em>. Handmade in the UK, one lemon at a time, in a real home kitchen.</p>
+      <p class="price-tag"><strong>£5.98</strong> for a pack of 3 lemons</p>
+      <div class="hero-ctas">
+        <a class="btn btn-pink btn-big" href="#preorder">Pre-order now</a>
+        <a class="btn btn-ghost" href="#lemons">What?! Tell me more</a>
+      </div>
+      <div class="countdown" aria-live="polite">
+        <div><span id="cd-days">0000</span><small>days</small></div>
+        <div><span id="cd-hours">00</span><small>hrs</small></div>
+        <div><span id="cd-mins">00</span><small>mins</small></div>
+        <div><span id="cd-secs">00</span><small>secs</small></div>
+      </div>
+      <p class="tiny"><span class="ph">Countdown to launch day. Exact 2030 date to be confirmed.</span></p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="sun"></div>
+      <svg class="hero-lemon spin-slow"><use href="#lemon-half"/></svg>
+      <svg class="hero-lemon2 bob"><use href="#lemon"/></svg>
+      <span class="burst b1">100%<br>sweet</span>
+      <span class="burst b2">hand<br>made</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Mayan lemons</span><span>★</span><span>Sugar inside</span><span>★</span><span>Handmade in the UK</span><span>★</span><span>Coming 2030</span><span>★</span><span>Pre-order now</span><span>★</span>
+      <span>Mayan lemons</span><span>★</span><span>Sugar inside</span><span>★</span><span>Handmade in the UK</span><span>★</span><span>Coming 2030</span><span>★</span><span>Pre-order now</span><span>★</span>
+    </div>
+  </div>
+
+  <!-- THE LEMONS -->
+  <section class="section lemons" id="lemons">
+    <div class="wrap two-col">
+      <div>
+        <p class="kicker">The lemons</p>
+        <h2>A lemon that <span class="hl-pink">doesn't</span> make you pull a face.</h2>
+        <p>Luxury Lemons are Mayan lemons with sugar inside, so they taste nice. Really nice. <span class="ph">All the zing and sunshine of a lemon, with a sweet heart hidden in the middle. Bite, squeeze, slice into a drink, or just eat one like an orange and feel smug about it.</span></p>
+        <ul class="ticks">
+          <li><span class="ph">Grown from Mayan lemon stock</span></li>
+          <li>Sugar sealed inside, by hand</li>
+          <li>Made in the UK</li>
+          <li><span class="ph">No pulling faces. Guaranteed.</span></li>
+        </ul>
+      </div>
+      <div class="cards">
+        <article class="card c-yellow"><h3>Zingy</h3><p><span class="ph">Bright, fresh, unmistakably lemon.</span></p></article>
+        <article class="card c-pink"><h3>Sweet</h3><p><span class="ph">A sugary centre that balances every bite.</span></p></article>
+        <article class="card c-teal"><h3>Rare</h3><p><span class="ph">Mayan lemons are hard to come by. Ours are hand-picked.</span></p></article>
+        <article class="card c-ink"><h3>Fancy</h3><p><span class="ph">The lemon you bring out when people come round.</span></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW THEY'RE MADE -->
+  <section class="section how" id="how">
+    <div class="wrap">
+      <p class="kicker">How they're made</p>
+      <h2>From lemon to <span class="outline-ink">luxury</span> in four steps.</h2>
+      <p class="sub">Every Luxury Lemon is made by hand, here in the UK. <span class="ph">Here's roughly how. (Placeholder steps: tell us the real process and we'll update this.)</span></p>
+      <ol class="steps">
+        <li><span class="num">1</span><h3><span class="ph">Pick</span></h3><p><span class="ph">We start with ripe Mayan lemons, chosen one by one for size, shine and smell.</span></p></li>
+        <li><span class="num">2</span><h3><span class="ph">Prep</span></h3><p><span class="ph">Each lemon is carefully opened up at the core, without losing a drop of juice.</span></p></li>
+        <li><span class="num">3</span><h3><span class="ph">Sweeten</span></h3><p><span class="ph">The secret bit. Sugar goes inside and the lemon is sealed back up by hand.</span></p></li>
+        <li><span class="num">4</span><h3><span class="ph">Rest &amp; pack</span></h3><p><span class="ph">The lemons rest so the sugar settles in, then they're packed and sent to you.</span></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- MAKERS -->
+  <section class="section makers" id="makers">
+    <div class="wrap two-col">
+      <div class="makers-art" aria-hidden="true">
+        <div class="house">
+          <div class="roof"></div>
+          <div class="walls"><span class="window"></span><span class="window"></span><span class="door"></span></div>
+          <svg class="house-lemon bob"><use href="#lemon"/></svg>
+        </div>
+        <p class="photo-note">Photo of the kitchen goes here</p>
+      </div>
+      <div>
+        <p class="kicker">Made at home</p>
+        <h2>Made at home, by hand.</h2>
+        <p>No factory. No conveyor belts. Every Luxury Lemon is made by hand in a home kitchen, here in the UK.</p>
+        <p><span class="ph">It started as a kitchen experiment and a very sticky worktop. A few hundred lemons later, we cracked it, and now we want to share them with everyone.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRE-ORDER -->
+  <section class="section preorder" id="preorder">
+    <div class="wrap preorder-box">
+      <svg class="po-lemon spin-slow" aria-hidden="true"><use href="#lemon-half"/></svg>
+      <p class="kicker">Pre-order</p>
+      <h2>Get first dibs.</h2>
+      <p class="price-tag"><strong>£5.98</strong> for a pack of 3 lemons</p>
+      <p class="sub">Pop your email in and you'll be first in the queue when Luxury Lemons launch in 2030. <span class="ph">No payment now. We'll email you before anything goes on sale.</span></p>
+
+      <form id="preorder-form" novalidate>
+        <label class="sr-only" for="email">Email address</label>
+        <div class="field-row">
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <button class="btn btn-pink btn-big" type="submit" id="submit-btn">Count me in</button>
+        </div>
+        <!-- Honeypot: hidden from people, bots fill it in -->
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="consent"><input type="checkbox" name="consent" id="consent" required> Yes, email me about my pre-order and the Luxury Lemons launch. I can unsubscribe any time.</label>
+        <div id="turnstile" class="turnstile"></div>
+        <p id="form-msg" class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="tiny"><span class="ph">We'll only use your email for Luxury Lemons news. See our privacy note below.</span></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Questions? Squeeze 'em.</h2>
+      <details><summary>When can I actually get one?</summary><p>Luxury Lemons launch in 2030. <span class="ph">Pre-order with your email and we'll tell you the exact date first.</span></p></details>
+      <details><summary>How much are they?</summary><p>£5.98 for a pack of three Luxury Lemons. <span class="ph">Delivery costs to be confirmed.</span></p></details>
+      <details><summary>Does pre-ordering cost anything?</summary><p><span class="ph">Nope. Pre-ordering just saves your place in the queue. No payment is taken now.</span></p></details>
+      <details><summary>What is a Mayan lemon?</summary><p><span class="ph">A rare variety of lemon. Placeholder: tell us what makes yours special and we'll add it here.</span></p></details>
+      <details><summary>Where do you deliver?</summary><p><span class="ph">UK first. More places later, we hope.</span></p></details>
+      <details><summary>Are they suitable for vegans?</summary><p><span class="ph">To be confirmed.</span></p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="logo logo-foot"><svg class="logo-mark" aria-hidden="true"><use href="#lemon"/></svg><span>Luxury<br>Lemons</span></div>
+    <p>Handmade at home in the UK. Coming 2030.</p>
+    <p class="tiny" id="privacy"><strong>Privacy:</strong> <span class="ph">We store your email address in a private Google Sheet, only use it to contact you about Luxury Lemons, and never sell or share it. Email us to be removed at any time: hello@example.com.</span></p>
+    <p class="tiny">&copy; <span id="year"></span> Luxury Lemons. <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
