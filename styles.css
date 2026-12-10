@@ -244,3 +244,24 @@ details p { padding: 0 1.3rem 1rem; margin: 0; }
 .price-tag::before { content: ""; position: absolute; left: .6em; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--ink); }
 .price-tag strong { font-family: var(--display); font-weight: 400; font-size: 1.6rem; color: var(--pink); margin-right: .25em; vertical-align: -2px; }
 .preorder-box .price-tag { margin: 0 0 1.4rem; }
+
+/* Price tag extras */
+.price-tag .pt-small { font-size: .85rem; font-weight: 500; opacity: .8; margin-left: .3em; white-space: nowrap; }
+
+/* Coming soon: 3D-printed lemons */
+.soon { background: var(--teal); border-top: 3px solid var(--ink); }
+.soon .kicker { color: var(--ink); }
+.soon-art { position: relative; display: grid; place-items: center; min-height: 320px; }
+.printer { position: relative; width: 280px; height: 280px; }
+.printer-frame { position: absolute; inset: 0 10px 30px; border: 6px solid var(--ink); border-bottom: 0; border-radius: 18px 18px 0 0; background: var(--white); box-shadow: var(--shadow); }
+.printer-head {
+  position: absolute; top: 40px; left: 50%; width: 60px; height: 34px; margin-left: -30px;
+  background: var(--pink); border: 4px solid var(--ink); border-radius: 8px;
+  animation: printhead 2.6s ease-in-out infinite;
+}
+.printer-head::after { content: ""; position: absolute; left: 50%; bottom: -16px; margin-left: -6px; border: 6px solid transparent; border-top: 10px solid var(--ink); }
+.printed-lemon { position: absolute; left: 50%; bottom: 36px; width: 150px; height: 105px; margin-left: -75px; filter: drop-shadow(4px 4px 0 var(--ink)); }
+.printer-bed { position: absolute; left: 0; right: 0; bottom: 18px; height: 22px; background: var(--ink); border-radius: 6px; }
+.b3 { top: 0; right: 4%; background: var(--yellow); transform: rotate(12deg); }
+@keyframes printhead { 0%,100% { transform: translateX(-60px); } 50% { transform: translateX(60px); } }
+@media (max-width: 560px) { .printer { transform: scale(.85); } .b3 { right: 0; } }

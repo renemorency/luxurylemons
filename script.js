@@ -27,4 +27,14 @@
     }, { threshold: 0.12 });
     revealEls.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
   }
+
+  // Back to top: the header is sticky, so jumping to it does nothing. Scroll the page instead.
+  document.querySelectorAll('a[href="#top"]').forEach(function (a) {
+    a.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+      if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+    });
+  });
 })();
