@@ -8,5 +8,9 @@ window.LL_CONFIG = {
 
   // 2. While true, guessed copy is highlighted with a pink "placeholder" tag.
   //    Set to false before showing the site publicly.
-  showPlaceholders: false
+  showPlaceholders: false,
+
+  // 3. 3D-printed lemons pre-order: the Google Form's "Send > <>" embed link
+  //    (ends in viewform?embedded=true). Leave empty to show "opens soon".
+  printedFormUrl: ""
 };

@@ -37,4 +37,15 @@
       if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
     });
   });
+
+  // 3D-printed lemons pre-order form
+  if (cfg.printedFormUrl) {
+    var box = document.getElementById("gform-3d");
+    box.querySelector("iframe").src = cfg.printedFormUrl;
+    box.hidden = false;
+    var link = document.getElementById("gform-3d-link");
+    link.querySelector("a").href = cfg.printedFormUrl.replace("embedded=true", "usp=sf_link");
+    link.hidden = false;
+    document.getElementById("gform-3d-soon").hidden = true;
+  }
 })();

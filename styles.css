@@ -265,3 +265,8 @@ details p { padding: 0 1.3rem 1rem; margin: 0; }
 .b3 { top: 0; right: 4%; background: var(--yellow); transform: rotate(12deg); }
 @keyframes printhead { 0%,100% { transform: translateX(-60px); } 50% { transform: translateX(60px); } }
 @media (max-width: 560px) { .printer { transform: scale(.85); } .b3 { right: 0; } }
+
+/* 3D lemons pre-order */
+.preorder-3d { margin-top: 4rem; box-shadow: 12px 12px 0 var(--ink); }
+.soon .two-col .btn { margin-top: .4rem; }
+.soon-note { font-weight: 700; font-size: 1.1rem; background: var(--white); border: 3px dashed var(--ink); border-radius: 14px; padding: 1rem 1.2rem; max-width: 520px; margin: 0 auto; }
