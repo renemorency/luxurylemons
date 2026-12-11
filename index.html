@@ -11,8 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script src="config.js?v=4"></script>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script src="config.js?v=5"></script>
 </head>
 <body id="top">
 
@@ -35,6 +35,15 @@
     <circle cx="100" cy="100" r="30" fill="#FFFFFF" stroke="#1B1340" stroke-width="4"/>
     <g fill="#FF3EA5"><rect x="88" y="88" width="9" height="9" transform="rotate(20 92 92)"/><rect x="104" y="92" width="9" height="9" transform="rotate(-15 108 96)"/><rect x="94" y="105" width="9" height="9" transform="rotate(40 98 109)"/></g>
   </symbol>
+  <symbol id="pen" viewBox="0 0 60 300">
+    <path d="M22 18 q-2 -14 8 -16 q10 2 8 16 Z" fill="#2BD9A0" stroke="#1B1340" stroke-width="4"/>
+    <path d="M30 6 q10 -6 20 0 q-10 8 -20 0 Z" fill="#2BD9A0" stroke="#1B1340" stroke-width="3"/>
+    <rect x="10" y="18" width="40" height="230" rx="18" fill="#FFE600" stroke="#1B1340" stroke-width="5"/>
+    <rect x="17" y="30" width="7" height="200" rx="3.5" fill="#fff" opacity=".7"/>
+    <text x="38" y="133" transform="rotate(90 38 133)" text-anchor="middle" font-family="Bagel Fat One, Arial Black, sans-serif" font-size="17" fill="#1B1340">Luxury Lemons</text>
+    <path d="M12 246 L48 246 L34 286 L26 286 Z" fill="#FF3EA5" stroke="#1B1340" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M26 286 L30 298 L34 286 Z" fill="#1B1340"/>
+  </symbol>
 </svg>
 
 <header class="nav">
@@ -45,8 +54,8 @@
   <nav aria-label="Main">
     <a href="#lemons">The lemons</a>
     <a href="#how">How they're made</a>
-    <a href="#makers">Made at home</a>
-    <a href="#coming-soon">3D lemons</a>
+    <a href="#makers">Meet Matt</a>
+    <a href="#coming-soon">3D range</a>
     <a href="#faq">FAQ</a>
   </nav>
   <a class="btn btn-pink" href="#preorder">Pre-order</a>
@@ -140,10 +149,11 @@
         </div>
       </div>
       <div>
-        <p class="kicker">Made at home</p>
-        <h2>Made at home.</h2>
-        <p>No factory. No conveyor belts. Every Luxury Lemon is made in a home kitchen, here in the UK.</p>
-        <p><span>It started as a kitchen experiment and a very sticky worktop. A few hundred lemons later, we cracked it, and now we want to share them with everyone.</span></p>
+        <p class="kicker">Meet the creator</p>
+        <h2>Made at home by Matt.</h2>
+        <p>Luxury Lemons is the creation of Matt. No factory. No conveyor belts. Every Luxury Lemon is made in Matt's home kitchen, here in the UK.</p>
+        <p>It started as a kitchen experiment and a very sticky worktop. A few hundred lemons later, Matt cracked it, and now wants to share them with everyone.</p>
+        <p class="sig">Matt, creator of Luxury Lemons</p>
       </div>
     </div>
   </section>
@@ -170,30 +180,44 @@
     <div class="wrap two-col">
       <div>
         <p class="kicker">Coming 2028</p>
-        <h2>3D-printed lemons.</h2>
-        <p>Can't wait until 2030? You won't have to. Arriving first, in 2028, is a range of Luxury Lemons 3D-printed lemons: bright, chunky, lemon-shaped pieces to put on a shelf, a desk or a windowsill.</p>
-        <p>They don't need a fridge and they'll never go off. They have their own pre-order list, separate from the Meyer lemons, so sign up below to be first in the queue for 2028.</p>
-        <a class="btn btn-pink btn-big" href="#preorder-3d">Pre-order 3D lemons</a>
+        <h2>The 3D-printed range.</h2>
+        <p>Can't wait until 2030? You won't have to. Arriving first, in 2028, is the Luxury Lemons 3D-printed range.</p>
+        <div class="products">
+          <article class="product">
+            <svg class="prod-icon" aria-hidden="true"><use href="#lemon"/></svg>
+            <div><h3>3D-printed lemon</h3><p>A bright, chunky lemon for a shelf, a desk or a windowsill. No fridge needed and it'll never go off.</p></div>
+            <p class="prod-price">£5.99<small>per lemon</small></p>
+          </article>
+          <article class="product">
+            <svg class="prod-icon prod-pen" aria-hidden="true"><use href="#pen"/></svg>
+            <div><h3>3D-printed pen</h3><p>A lemon-yellow pen with Luxury Lemons on the side and a little green 3D-printed stalk on top.</p></div>
+            <p class="prod-price">£7.99<small>per pen</small></p>
+          </article>
+        </div>
+        <p>The 3D range has its own pre-order list, separate from the Meyer lemons.</p>
+        <a class="btn btn-pink btn-big" href="#preorder-3d">Pre-order the 3D range</a>
       </div>
       <div class="soon-art" aria-hidden="true">
         <div class="printer">
           <div class="printer-frame"></div>
           <div class="printer-head"></div>
           <svg class="printed-lemon"><use href="#lemon"/></svg>
+          <svg class="printed-pen bob"><use href="#pen"/></svg>
           <div class="printer-bed"></div>
         </div>
         <span class="burst b3">coming<br>2028</span>
       </div>
     </div>
     <div class="wrap preorder-box preorder-3d" id="preorder-3d">
-      <p class="kicker">Pre-order: 3D-printed lemons</p>
-      <h2>Bag a 3D lemon for 2028.</h2>
-      <p class="sub">This list is just for the 3D-printed lemons. No payment now. We'll email you before they go on sale in 2028.</p>
+      <p class="kicker">Pre-order: 3D-printed range</p>
+      <h2>Bag a 3D lemon or pen for 2028.</h2>
+      <p class="price-tag"><strong>£5.99</strong> per lemon <span class="pt-small">· £7.99 per pen</span></p>
+      <p class="sub">This list is just for the 3D-printed lemons and pens. No payment now. We'll email you before they go on sale in 2028.</p>
       <div class="gform" id="gform-3d" hidden>
         <iframe title="3D-printed lemons pre-order form" loading="lazy"></iframe>
       </div>
       <p class="tiny" id="gform-3d-link" hidden>Form not showing? <a target="_blank" rel="noopener">Open it in a new tab</a>.</p>
-      <p class="soon-note" id="gform-3d-soon">The 3D lemon pre-order list opens very soon. Check back shortly!</p>
+      <p class="soon-note" id="gform-3d-soon">The 3D range pre-order list opens very soon. Check back shortly!</p>
     </div>
   </section>
 
@@ -210,10 +234,10 @@
       <details><summary>What does a Luxury Lemon taste like?</summary><p>Like a lemon that's been on holiday. You get the fresh, zesty lemon flavour, but softened by the Meyer lemon's natural sweetness and the sugar inside.</p></details>
       <details><summary>How do I eat one?</summary><p>However you like. Slice it into wedges, squeeze it over pancakes or yoghurt, drop a slice into a drink, or just eat it like an orange.</p></details>
       <details><summary>How should I store them?</summary><p>Keep them in the fridge and enjoy them soon after they arrive. Full storage advice will come with every order.</p></details>
-      <details><summary>Where are they made?</summary><p>In a home kitchen in the UK. No factory, no conveyor belts.</p></details>
+      <details><summary>Who makes Luxury Lemons?</summary><p>Luxury Lemons is the creation of Matt. Every lemon is made in Matt's home kitchen in the UK. No factory, no conveyor belts.</p></details>
       <details><summary>Where do you deliver?</summary><p>UK first. More places later, we hope.</p></details>
       <details><summary>Do they make a good gift?</summary><p>We think so. A lemon you can actually enjoy eating is a pretty great surprise.</p></details>
-      <details><summary>What are the 3D-printed lemons?</summary><p>Decorative 3D-printed lemons from Luxury Lemons, arriving in 2028. They're for looking at, not eating! They have their own pre-order list, separate from the Meyer lemons.</p></details>
+      <details><summary>What's in the 3D-printed range?</summary><p>Decorative 3D-printed lemons (£5.99 each) and 3D-printed pens with Luxury Lemons on the side and a little green stalk on top (£7.99 each). Both arrive in 2028. They're for looking at and writing with, not eating! The range has its own pre-order list, separate from the Meyer lemons.</p></details>
       <details><summary>Are they suitable for vegans?</summary><p>Yes, they are suitable for vegans.</p></details>
     </div>
   </section>
@@ -223,12 +247,12 @@
 <footer class="footer">
   <div class="wrap footer-grid">
     <div class="logo logo-foot"><svg class="logo-mark" aria-hidden="true"><use href="#lemon"/></svg><span>Luxury<br>Lemons</span></div>
-    <p>Made at home in the UK. Coming 2030.</p>
+    <p>Created by Matt. Made at home in the UK. 3D range 2028, Meyer lemons 2030.</p>
     <p class="tiny" id="privacy"><strong>Privacy:</strong> <span class="ph">We store your email address in a private Google Sheet, only use it to contact you about Luxury Lemons, and never sell or share it. Ask us to remove it at any time.</span></p>
     <p class="tiny">&copy; <span id="year"></span> Luxury Lemons. <a href="#top" class="to-top">Back to top ↑</a></p>
   </div>
 </footer>
 
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
