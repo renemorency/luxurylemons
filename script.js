@@ -47,5 +47,6 @@
     link.querySelector("a").href = cfg.printedFormUrl.replace("embedded=true", "usp=sf_link");
     link.hidden = false;
     document.getElementById("gform-3d-soon").hidden = true;
+    document.getElementById("gform-3d-privacy").hidden = false;
   }
 })();
