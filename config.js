@@ -12,5 +12,5 @@ window.LL_CONFIG = {
 
   // 3. 3D-printed lemons pre-order: the Google Form's "Send > <>" embed link
   //    (ends in viewform?embedded=true). Leave empty to show "opens soon".
-  printedFormUrl: ""
+  printedFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd12hciURzU0Ur7TywVtDUFaNgbYbcsZLd3xrhqvhUDbzaWbw/viewform?embedded=true"
 };
