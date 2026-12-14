@@ -287,3 +287,14 @@ details p { padding: 0 1.3rem 1rem; margin: 0; }
   .prod-icon { width: 48px; height: 34px; }
   .printed-pen { left: 0; }
 }
+
+/* Lemonade + full 3D range (Dec 14) */
+.hero-glass { position: absolute; width: 30%; height: 42%; right: 0; bottom: 0; transform: rotate(8deg); filter: drop-shadow(6px 6px 0 var(--ink)); }
+.house-glass { width: 90px; height: 135px; right: -30px; bottom: -10px; transform: rotate(6deg); }
+.wrap.products { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; margin-top: 3.5rem; margin-bottom: 0; }
+.wrap.products .product { grid-template-columns: 56px minmax(0, 1fr); align-items: start; }
+.wrap.products .prod-price { grid-column: 2; text-align: left; }
+.wrap.products .prod-price small { display: inline; margin-left: .4em; }
+.prod-icon.prod-badge { width: 56px; height: 56px; }
+@media (max-width: 900px) { .wrap.products { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .wrap.products { grid-template-columns: 1fr; } }
